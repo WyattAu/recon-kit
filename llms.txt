@@ -1,0 +1,14 @@
+# recon-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [recon-kit](https://docs.rs/recon-kit): v?, 
+
+## Docs
+
+- [recon-kit site](https://recon-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/recon-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
