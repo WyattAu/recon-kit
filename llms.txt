@@ -1,10 +1,10 @@
 # recon-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Bank statement types and a matching engine for reconciling statements against a ledger: no format parsing, no floats, no silent auto-matching. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [recon-kit](https://docs.rs/recon-kit): v?, 
+- [recon-kit](https://docs.rs/recon-kit): v0.2.0, Bank statement types and a matching engine for reconciling statements against a ledger: no format parsing, no floats, no silent auto-matching
 
 ## Docs
 
